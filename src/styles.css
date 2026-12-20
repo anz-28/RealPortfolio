@@ -10,7 +10,7 @@
   --text: #e9e5e9;
   --muted: #89838c;
   --line: #302c32;
-  --accent: #cb783d;
+  --accent: #a30900;
   --mono: 'Lettera Mono LL', 'Space Mono', monospace;
 }
 
@@ -88,7 +88,7 @@ a:focus-visible {
 .coffee-joke .coffee-joke-answer,
 .text-link span {
   color: transparent;
-  background-image: linear-gradient(135deg, var(--accent) 0%, var(--accent) 35%, #71787e 43%, #dce1e5 47%, #fff 49%, #92999f 52%, #f2f4f5 56%, #737a80 61%, var(--accent) 65%, var(--accent) 100%);
+  background-image: linear-gradient(135deg, var(--accent) 0%, var(--accent) 35%, #260303 46%, #490505 47.5%, #a32323 48.5%, #fff1ef 49%, #ad2521 50%, #490505 52%, #260303 54%, var(--accent) 65%, var(--accent) 100%);
   background-size: 200% 100%;
   background-position: 160% 50%;
   background-clip: text;
@@ -414,7 +414,7 @@ a:focus-visible {
   position: absolute;
   top: 27%;
   left: 20%;
-  border: 1px solid #2788566b;
+  border: 1px solid rgba(163, 9, 0, .42);
   background: #17131ce8;
   box-shadow: 0 15px 44px #0007;
   transform: rotate(-4deg);
@@ -515,7 +515,7 @@ a:focus-visible {
 
 .network-connections {
   fill: none;
-  stroke: #278856;
+  stroke: var(--accent);
   stroke-width: 1.2;
   opacity: .42;
 }
@@ -524,7 +524,7 @@ a:focus-visible {
   fill: #30243c;
   stroke: #c39ae8;
   stroke-width: 1.5;
-  filter: drop-shadow(0 0 5px #27885699);
+  filter: drop-shadow(0 0 5px rgba(163, 9, 0, .6));
 }
 
 .project-info {
