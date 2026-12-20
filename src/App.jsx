@@ -1,4 +1,6 @@
 import { MotionConfig, motion } from 'motion/react';
+import untitledBase from './assets/imgs/Untitled.svg';
+import untitledOverlay from './assets/imgs/Untitled (1).svg';
 
 const projects = [
   {
@@ -104,47 +106,12 @@ function App() {
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.9, delay: 0.25, ease: [0.22, 1, 0.36, 1] }}
           >
-            <svg className="coffee-illustration" viewBox="0 0 400 400" aria-hidden="true">
-              <defs>
-                <radialGradient id="coffee-glow">
-                  <stop stopColor="#278856" stopOpacity=".24" />
-                  <stop offset="1" stopColor="#278856" stopOpacity="0" />
-                </radialGradient>
-                <linearGradient id="coffee-mug-fill" x1="0" y1="0" x2="1" y2="0">
-                  <stop stopColor="#1c3825" />
-                  <stop offset=".18" stopColor="#3e6849" />
-                  <stop offset=".5" stopColor="#5a8263" />
-                  <stop offset=".82" stopColor="#3e6849" />
-                  <stop offset="1" stopColor="#1c3825" />
-                </linearGradient>
-                <linearGradient id="coffee-mug-shade" x1="0" y1="0" x2="1" y2="0">
-                  <stop stopColor="#14231a" stopOpacity=".68" />
-                  <stop offset=".16" stopColor="#14231a" stopOpacity=".16" />
-                  <stop offset=".5" stopColor="#14231a" stopOpacity="0" />
-                  <stop offset=".84" stopColor="#14231a" stopOpacity=".16" />
-                  <stop offset="1" stopColor="#14231a" stopOpacity=".68" />
-                </linearGradient>
-                <clipPath id="coffee-cup-shape">
-                  <path d="M120 147c3 55 4 113 18 137 10 18 32 25 62 25s52-7 62-25c14-24 15-82 18-137z" />
-                </clipPath>
-              </defs>
-              <circle cx="200" cy="200" r="150" fill="url(#coffee-glow)" />
-              <g className="coffee-mug" transform="translate(-20 -20) scale(1.1)">
-                <path d="M271 174c77-17 81 96-3 80" transform="translate(5 7)" fill="none" stroke="#101811" strokeOpacity=".8" strokeWidth="34" strokeLinecap="round" />
-                <path d="M271 174c77-17 81 96-3 80" fill="none" stroke="#638b6b" strokeWidth="30" strokeLinecap="round" />
-                <path d="M271 174c77-17 81 96-3 80" fill="none" stroke="#263b2c" strokeWidth="15" strokeLinecap="round" />
-                <path d="M120 147c3 55 4 113 18 137 10 18 32 25 62 25s52-7 62-25c14-24 15-82 18-137z" transform="translate(5 7)" fill="#101811" fillOpacity=".7" />
-                <path d="M120 147c3 55 4 113 18 137 10 18 32 25 62 25s52-7 62-25c14-24 15-82 18-137z" fill="none" stroke="#638b6b" strokeWidth="12" strokeLinejoin="round" />
-                <path d="M120 147c3 55 4 113 18 137 10 18 32 25 62 25s52-7 62-25c14-24 15-82 18-137z" fill="url(#coffee-mug-fill)" stroke="#17231b" strokeWidth="4" strokeLinejoin="round" />
-                <rect x="118" y="145" width="164" height="168" fill="url(#coffee-mug-shade)" clipPath="url(#coffee-cup-shape)" />
-                <ellipse cx="200" cy="148" rx="84" ry="21" fill="#638b6b" />
-                <ellipse cx="200" cy="148" rx="78" ry="17" fill="#18231b" stroke="#17231b" strokeWidth="2" />
-                <ellipse cx="200" cy="148" rx="66" ry="10" fill="#d8c6a2" />
-                <path d="M139 148c18-8 42-11 62-9" fill="none" stroke="#f1e4c6" strokeOpacity=".8" strokeWidth="2" strokeLinecap="round" />
-                <path className="coffee-steam steam-one" d="M164 142c-11-15 12-19 2-36" fill="none" stroke="#72d891" strokeOpacity="1" strokeWidth="3" strokeLinecap="round" />
-                <path className="coffee-steam steam-two" d="M198 142c-12-17 13-21 2-40" fill="none" stroke="#72d891" strokeOpacity="1" strokeWidth="3" strokeLinecap="round" />
-                <path className="coffee-steam steam-three" d="M229 142c-11-15 12-20 2-36" fill="none" stroke="#72d891" strokeOpacity="1" strokeWidth="3" strokeLinecap="round" />
-              </g>
+            <img className="coffee-illustration coffee-illustration-base" src={untitledBase} alt="" aria-hidden="true" />
+            <img className="coffee-illustration coffee-illustration-overlay" src={untitledOverlay} alt="" aria-hidden="true" />
+            <svg className="coffee-smoke" viewBox="0 0 440 440" aria-hidden="true">
+              <path className="coffee-steam steam-one" d="M108 66c-8-10 8-15 0-24s6-15 1-24" />
+              <path className="coffee-steam steam-two" d="M128 53c-8-10 8-15 0-24s6-15 1-24" />
+              <path className="coffee-steam steam-three" d="M148 43c-8-10 8-15 0-24s6-15 1-24" />
             </svg>
           </motion.div>
           <motion.div
