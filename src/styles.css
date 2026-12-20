@@ -194,6 +194,12 @@ a:focus-visible {
   font-weight: 500;
 }
 
+.hero h1 .accent-word {
+  display: inline-block;
+  padding-inline: .04em;
+  margin-inline: -.04em;
+}
+
 .hero-bottom {
   display: flex;
   align-items: flex-end;
