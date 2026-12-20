@@ -772,7 +772,11 @@ a:focus-visible {
 
   .hero-art {
     width: 125%;
-    margin-right: -15%;
+    margin-right: -14%;
+  }
+
+  .coffee-illustration-base {
+    transform: rotate(30deg) scale(.7);
   }
 
   .hero-bottom {
